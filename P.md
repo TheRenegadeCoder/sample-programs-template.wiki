@@ -1,0 +1,8 @@
+The following table contains all the existing languages in the repository that start with the letter P:
+
+| Language                                                               | Article(s)                                                            | Issue(s)                                                                                      | Test(s)                                                                                             | # of Snippets |
+| ---------------------------------------------------------------------- | --------------------------------------------------------------------- | --------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------- | ------------- |
+| [Python](/TheRenegadeCoder/sample-programs/tree/main/archive/p/python) | [Here](https://sample-programs.therenegadecoder.com/languages/python) | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+python) | [Here](https://github.com/TheRenegadeCoder/sample-programs/blob/main/archive/p/python/testinfo.yml) | 0             |
+| **Totals**                                                             |                                                                       |                                                                                               |                                                                                                     | 0             |
+
+< [Previous (J)](/TheRenegadeCoder/sample-programs/wiki/J) | [Next (C)](/TheRenegadeCoder/sample-programs/wiki/C) >
